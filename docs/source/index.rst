@@ -35,7 +35,7 @@ Simple locate and read a file:
    >>> import s3fs
    >>> s3 = s3fs.S3FileSystem(anon=True)
    >>> s3.ls('my-bucket')
-   ['my-file.txt']
+   ['my-bucket/my-file.txt']
    >>> with s3.open('my-bucket/my-file.txt', 'rb') as f:
    ...     print(f.read())
    b'Hello, world'

@@ -397,7 +397,7 @@ class S3FileSystem(AsyncFileSystem):
     --------
     >>> s3 = S3FileSystem(anon=False)  # doctest: +SKIP
     >>> s3.ls('my-bucket/')  # doctest: +SKIP
-    ['my-file.txt']
+    ['my-bucket/my-file.txt']
 
     >>> with s3.open('my-bucket/my-file.txt', mode='rb') as f:  # doctest: +SKIP
     ...     print(f.read())  # doctest: +SKIP
